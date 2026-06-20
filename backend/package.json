@@ -1,0 +1,14 @@
+{
+  "name": "api-usuarios-docker",
+  "version": "1.0.0",
+  "description": "API backend para cadastro e listagem de usuários usando Node.js, Express e MySQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "mysql2": "^3.9.7"
+  }
+}
